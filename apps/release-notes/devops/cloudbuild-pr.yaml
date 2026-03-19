@@ -1,6 +1,6 @@
 steps:
   # install / setup ci
-  - name: node:20.6.1
+  - name: node:24
     script: |
       #!/usr/bin/env bash
       npm install --global pnpm
