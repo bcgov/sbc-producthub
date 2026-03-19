@@ -2,6 +2,9 @@
   "name": "release-notes",
   "version": "1.0.1",
   "private": true,
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "build-check": "nuxt build",
     "build": "nuxt generate",
